@@ -163,6 +163,6 @@ Please, feel free to get in touch!<br>
 Photo credit: background image, <em>Plages Landes</em>.
 </div>
 <div>
-Last update: `r paste(month.name[as.integer(format(Sys.Date(), "%m"))], format(Sys.Date(), "%Y"))`
+Last update: `December 2026`
 </div>
 </div>
