@@ -29,12 +29,12 @@ opts_chunk$set(
     
     <li>
       Competitive Equilibrium and Market Failures – BSc Economics (<em>in French</em>)<br>
-      Paris 1 Panthéon-Sorbonne (<em>2026–27</em>)
+      Paris 1 Panthéon-Sorbonne (<em>2026–27 </em>)
     </li>
     
     <li>
       Social Protection – BSc Economics (<em>in French</em>)<br>
-      Paris 1 Panthéon-Sorbonne (<em>2025–26</em>)
+      Paris 1 Panthéon-Sorbonne (<em>2025–26 </em>)
     </li>
     
   </ul>
