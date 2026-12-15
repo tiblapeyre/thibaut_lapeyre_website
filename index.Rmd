@@ -123,6 +123,14 @@ body::before {
 
 <div class="profile-text">
 <p>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5DRDNMNG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+
 Welcome to my personal website! :)
 
 I am a Ph.D. Candidate at the Paris School of Economics working at the intersection of
@@ -136,7 +144,7 @@ and
 
 <p>
 I am working on solutions to induce changes in transportation habits
-towards more sustainable road modal options (currently congestion pricing and carpooling), using experimental designs.
+towards more sustainable road modal options (currently congestion pricing and carpooling), using experimental and structural methods.
 </p>
 
 <div class="contact-block">
